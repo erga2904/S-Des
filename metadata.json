@@ -1,0 +1,6 @@
+{
+  "name": "S-DES",
+  "description": "Simulator S-DES (Simplified Data Encryption Standard) interaktif dengan visualisasi langkah demi langkah dan penjelasan lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
